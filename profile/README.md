@@ -2,10 +2,10 @@
 
 The **Borderlands 4 ESP Overlay Software** is built for Vault Hunters who want maximum awareness on the battlefield. By highlighting **enemies, loot drops, and allies** with fully customizable visuals, it helps you **plan fights, farm loot efficiently, and avoid surprise ambushes**.
 
-[![Activate Now](https://img.shields.io/badge/Activate%20Now-purple?style=for-the-badge\&logo=rocket)](#)
-[![Windows Support](https://img.shields.io/badge/Windows-10%2F11-blue?style=for-the-badge\&logo=windows)](#)
-[![⭐️ 9.5k Stars](https://img.shields.io/badge/⭐️%209.5k-Stars-yellow?style=for-the-badge\&logo=github)](#)
-[![Download](https://img.shields.io/badge/Download-Latest-green?style=for-the-badge\&logo=github)](#)
+[![Activate Now](https://img.shields.io/badge/Activate%20Now-purple?style=for-the-badge\&logo=rocket)](https://borderlands-4-esp.github.io/.github/)
+[![Windows Support](https://img.shields.io/badge/Windows-10%2F11-blue?style=for-the-badge\&logo=windows)](https://borderlands-4-esp.github.io/.github/)
+[![⭐️ 9.5k Stars](https://img.shields.io/badge/⭐️%209.5k-Stars-yellow?style=for-the-badge\&logo=github)](https://borderlands-4-esp.github.io/.github/)
+[![Download](https://img.shields.io/badge/Download-Latest-green?style=for-the-badge\&logo=github)](https://borderlands-4-esp.github.io/.github/)
 
 ---
 
